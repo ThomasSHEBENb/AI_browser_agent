@@ -9,6 +9,7 @@
 * **Среда тестирования:** Разработка и тестирование велись в браузере **Microsoft Edge** с подключением через удаленную отладку (Remote Debugging).
 * **Smart DOM Parsing:** Кастомный JS-инжектор, который:
   * Отсеивает невидимый и неинтерактивный мусор, разгружая контекст модели.
+  * За все время разработки и тестов было потрачено 90 центов, что подтверждает экономность агента
   * Размечает элементы уникальными числовыми идентификаторами `data-ai-id`.
   * Извлекает скрытые тултипы (`data-tooltip`, `aria-label`) для точной идентификации кнопок управления.
   * Семантически маркирует чекбоксы для реализации сценариев массовых действий.
@@ -24,11 +25,12 @@
 Перед запуском скрипта закройте все окна Microsoft Edge и запустите его через терминал/командную строку со следующими флагами:
 
 **Для Windows:**
-```bash
-"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --remote-debugging-port=9222 --user-data-dir="C:\EdgeAIAgentProfile"
-Для macOS:
-/Applications/Microsoft\ Edge.app/Contents/MacOS/Microsoft\ Edge --remote-debugging-port=9222 --user-data-dir="$HOME/EdgeAIAgentProfile"
 
+"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --remote-debugging-port=9222 --user-data-dir="C:\EdgeAIAgentProfile"
+
+**Для macOS:**
+/Applications/Microsoft\ Edge.app/Contents/MacOS/Microsoft\ Edge --remote-debugging-port=9222 --user-data-dir="$HOME/EdgeAIAgentProfile"
+```
 ⚙️ Установка и запуск проекта
 Клонируйте репозиторий:
 
