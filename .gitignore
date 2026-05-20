@@ -1,0 +1,19 @@
+# Секреты и ключи
+.env
+
+# Виртуальное окружение
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Артефакты Playwright и скриншоты (если сохранял локально)
+*.jpeg
+*.png
+test-results/
+
+chromium_user_data/
+browser_profile/
+.pytest_cache/
